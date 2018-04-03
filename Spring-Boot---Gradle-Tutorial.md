@@ -1,4 +1,5 @@
 **Spring Boot - Gradle Tutorial**
+
 https://spring.io/guides/gs/spring-boot/#scratch
 
 **Requirements**
@@ -6,6 +7,7 @@ https://spring.io/guides/gs/spring-boot/#scratch
 2. Install on eclipse -> SpringSource Tool Suite (STS).
 
 **Spring Boot - MongoDB Integration Tutorial**
+
 http://mongodb.github.io/mongo-java-driver/3.4/driver/getting-started/quick-start/
 
 **Other Notes**
